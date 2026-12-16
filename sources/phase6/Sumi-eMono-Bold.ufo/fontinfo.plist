@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ascender</key>
+	<integer>650</integer>
+	<key>capHeight</key>
+	<integer>630</integer>
+	<key>descender</key>
+	<integer>-195</integer>
+	<key>familyName</key>
+	<string>Sumi eMono 006 Experimental</string>
+	<key>italicAngle</key>
+	<integer>0</integer>
+	<key>openTypeHeadCreated</key>
+	<string>2026/12/14 00:00:00</string>
+	<key>openTypeHheaAscender</key>
+	<integer>790</integer>
+	<key>openTypeHheaDescender</key>
+	<integer>-240</integer>
+	<key>openTypeHheaLineGap</key>
+	<integer>0</integer>
+	<key>openTypeNameDescription</key>
+	<string>Sumi eMono 0.006 experimental upright weight study.</string>
+	<key>openTypeNameUniqueID</key>
+	<string>Sumi-eMono-006Experimental-Bold;0.006</string>
+	<key>openTypeNameVersion</key>
+	<string>Version 0.006 Experimental</string>
+	<key>openTypeOS2Panose</key>
+	<array>
+		<integer>2</integer>
+		<integer>0</integer>
+		<integer>5</integer>
+		<integer>9</integer>
+		<integer>0</integer>
+		<integer>0</integer>
+		<integer>0</integer>
+		<integer>0</integer>
+		<integer>0</integer>
+		<integer>0</integer>
+	</array>
+	<key>openTypeOS2Selection</key>
+	<array>
+		<integer>7</integer>
+	</array>
+	<key>openTypeOS2Type</key>
+	<array/>
+	<key>openTypeOS2TypoAscender</key>
+	<integer>790</integer>
+	<key>openTypeOS2TypoDescender</key>
+	<integer>-240</integer>
+	<key>openTypeOS2TypoLineGap</key>
+	<integer>0</integer>
+	<key>openTypeOS2WeightClass</key>
+	<integer>700</integer>
+	<key>openTypeOS2WidthClass</key>
+	<integer>5</integer>
+	<key>openTypeOS2WinAscent</key>
+	<integer>790</integer>
+	<key>openTypeOS2WinDescent</key>
+	<integer>240</integer>
+	<key>postscriptFontName</key>
+	<string>Sumi-eMono-006Experimental-Bold</string>
+	<key>postscriptFullName</key>
+	<string>Sumi eMono 006 Experimental Bold</string>
+	<key>postscriptIsFixedPitch</key>
+	<true/>
+	<key>postscriptUnderlinePosition</key>
+	<integer>-110</integer>
+	<key>postscriptUnderlineThickness</key>
+	<integer>65</integer>
+	<key>styleMapFamilyName</key>
+	<string>Sumi eMono</string>
+	<key>styleMapStyleName</key>
+	<string>regular</string>
+	<key>styleName</key>
+	<string>Bold</string>
+	<key>unitsPerEm</key>
+	<integer>1000</integer>
+	<key>versionMajor</key>
+	<integer>0</integer>
+	<key>versionMinor</key>
+	<integer>6</integer>
+	<key>xHeight</key>
+	<integer>470</integer>
+</dict>
+</plist>

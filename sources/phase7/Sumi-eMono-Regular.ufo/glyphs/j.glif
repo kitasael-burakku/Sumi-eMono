@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="j" format="2">
+  <advance width="600" />
+  <unicode hex="006A" />
+  <outline>
+    <contour>
+      <point x="291" y="587" type="qcurve" />
+      <point x="291" y="608" />
+      <point x="319" y="632" />
+      <point x="337" y="632" type="qcurve" />
+      <point x="354" y="632" />
+      <point x="384" y="605" />
+      <point x="384" y="575" type="qcurve" />
+      <point x="384" y="554" />
+      <point x="355" y="530" />
+      <point x="338" y="530" type="qcurve" />
+      <point x="320" y="530" />
+      <point x="291" y="557" />
+    </contour>
+    <contour>
+      <point x="206" y="-57" type="qcurve" />
+      <point x="220" y="-57" />
+      <point x="235" y="-67" />
+      <point x="244" y="-82" />
+      <point x="252" y="-98" />
+      <point x="266" y="-108" />
+      <point x="278" y="-108" type="qcurve" />
+      <point x="289" y="-108" />
+      <point x="304" y="-75" />
+      <point x="313" y="-17" />
+      <point x="317" y="60" />
+      <point x="317" y="105" type="qcurve" />
+      <point x="317" y="144" />
+      <point x="314" y="227" />
+      <point x="310" y="305" />
+      <point x="306" y="369" />
+      <point x="303" y="410" />
+      <point x="303" y="414" type="qcurve" />
+      <point x="303" y="434" />
+      <point x="329" y="455" />
+      <point x="345" y="455" type="qcurve" />
+      <point x="360" y="455" />
+      <point x="386" y="436" />
+      <point x="387" y="417" type="qcurve" />
+      <point x="393" y="326" />
+      <point x="402" y="164" />
+      <point x="402" y="95" type="qcurve" />
+      <point x="402" y="7" />
+      <point x="380" y="-122" />
+      <point x="327" y="-192" />
+      <point x="278" y="-192" type="qcurve" />
+      <point x="251" y="-192" />
+      <point x="208" y="-171" />
+      <point x="179" y="-141" />
+      <point x="164" y="-110" />
+      <point x="164" y="-99" type="qcurve" />
+      <point x="164" y="-82" />
+      <point x="189" y="-57" />
+    </contour>
+  </outline>
+</glyph>

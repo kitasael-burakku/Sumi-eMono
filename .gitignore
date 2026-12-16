@@ -1,0 +1,16 @@
+# Copyright (c) 2026 kitasa-elburakku
+# SPDX-License-Identifier: MIT
+
+# Local environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Build outputs are reproduced with `make`. Only the pinned SHA-256
+# manifests that the build checks against are versioned.
+/build/**
+!/build/**/
+!/build/**/SHA256SUMS
+
+# Release artifacts prepared locally for GitHub Releases: never committed.
+/dist/

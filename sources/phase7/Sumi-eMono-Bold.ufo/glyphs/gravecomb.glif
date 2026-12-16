@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="gravecomb" format="2">
+  <advance width="0" />
+  <unicode hex="0300" />
+  <anchor x="0" y="0" name="_top" />
+  <anchor x="0" y="141.0" name="top" />
+  <outline>
+    <contour>
+      <point x="60" y="1" type="qcurve" />
+      <point x="55" y="1" />
+      <point x="51" y="2" type="qcurve" />
+      <point x="-72" y="25" type="line" />
+      <point x="-85" y="27" />
+      <point x="-104" y="46" />
+      <point x="-105" y="57" type="qcurve" />
+      <point x="-105" y="61" />
+      <point x="-103" y="65" type="qcurve" />
+      <point x="-99" y="76" />
+      <point x="-74" y="90" />
+      <point x="-60" y="91" type="qcurve" />
+      <point x="-55" y="91" />
+      <point x="-51" y="90" type="qcurve" />
+      <point x="72" y="67" type="line" />
+      <point x="85" y="65" />
+      <point x="104" y="46" />
+      <point x="105" y="35" type="qcurve" />
+      <point x="105" y="31" />
+      <point x="103" y="27" type="qcurve" />
+      <point x="99" y="16" />
+      <point x="74" y="2" />
+    </contour>
+  </outline>
+</glyph>

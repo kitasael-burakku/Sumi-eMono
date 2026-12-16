@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="perpendicular" format="2">
+  <advance width="600"/>
+  <unicode hex="22A5"/>
+  <outline>
+    <contour>
+      <point x="86" y="59" type="line"/>
+      <point x="67" y="59"/>
+      <point x="54" y="72" type="qcurve"/>
+      <point x="44" y="82"/>
+      <point x="44" y="110"/>
+      <point x="54" y="120" type="qcurve"/>
+      <point x="67" y="133"/>
+      <point x="86" y="133" type="qcurve"/>
+      <point x="258" y="133" type="line"/>
+      <point x="258" y="560" type="line"/>
+      <point x="258" y="574"/>
+      <point x="268" y="584" type="qcurve"/>
+      <point x="281" y="597"/>
+      <point x="319" y="597"/>
+      <point x="332" y="584" type="qcurve"/>
+      <point x="342" y="574"/>
+      <point x="342" y="560" type="qcurve"/>
+      <point x="342" y="133" type="line"/>
+      <point x="514" y="133" type="line"/>
+      <point x="533" y="133"/>
+      <point x="546" y="120" type="qcurve"/>
+      <point x="556" y="110"/>
+      <point x="556" y="82"/>
+      <point x="546" y="72" type="qcurve"/>
+      <point x="533" y="59"/>
+      <point x="514" y="59" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

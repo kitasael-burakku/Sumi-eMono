@@ -1,0 +1,77 @@
+FONTLOG for the Sumi-eMono fonts
+
+This file provides detailed information on the Sumi-eMono Font Software.
+This information should be distributed along with the Sumi-eMono fonts
+and any derivative works.
+
+Basic Font Information
+
+Sumi-eMono is an original monospaced typeface for programming, drawn from
+the handwriting of its designer, Keiko. Every glyph was drawn for this
+project; no outline was copied from another font.
+
+Copyright (c) 2026, kitasa-elburakku, with Reserved Font Name "Sumi-eMono".
+Designed by Keiko.
+
+The Font Software is licensed under the SIL Open Font License, Version 1.1
+(see OFL.txt and OFL-FAQ.txt). The project's own build, validation and
+installation tools are licensed under the MIT License (see LICENSE-MIT.txt).
+LICENSING.md lists which files fall under each licence.
+
+This release (0.009) contains:
+- five static weights: Light (300), Regular (400), Medium (500),
+  SemiBold (600) and Bold (700);
+- one variable font with a wght axis from 300 to 700 and five named
+  instances;
+- 1009 Unicode characters and 1056 glyphs per face: Latin-1, Latin
+  Extended-A, monotonic Greek, Box Drawing, Block Elements, Braille
+  Patterns, mathematical operators, arrows and interface symbols;
+- 39 programming ligatures (calt), each keeping one cell per character,
+  and 64 sequences deliberately left unligated;
+- 17 combining marks with mark/mkmk positioning and ccmp compositions;
+- a 600-unit cell on a 1000-unit em.
+
+Sumi-eMono has no italic. Applications that request italic may slant the
+upright design synthetically.
+
+Sumi eMono Nerd Font Mono 0.008, a separate local variant that adds
+third-party icons, is not part of this Font Software and is not covered
+by this FONTLOG or by OFL.txt.
+
+ChangeLog
+
+Version 0.009 (first public Sumi-eMono release)
+- New family name Sumi-eMono (with an ASCII hyphen); the PostScript names
+  are unchanged.
+- Added copyright, Reserved Font Name, designer, licence and licence URL
+  to the name table; version 0.009.
+- Outlines, metrics, OpenType features and repertoire are those of 0.007,
+  unchanged.
+- Approved after the designer's interactive acceptance in Kitty and QML
+  (legibility at 9.25 pt, ligature selection, copy and paste, cursor
+  movement, real code, Fastfetch, Starship, Powerline, Regular and Bold,
+  weight interpolation, everyday use).
+
+Version 0.008 (Sumi eMono Nerd Font Mono, local variant)
+- Separate family that adds 10 488 Nerd Fonts v3.5.1 icons to the 0.007
+  faces. Kept local; not distributed with this Font Software.
+
+Version 0.007 (Sumi eMono)
+- Repertoire extended to 1009 characters and 1056 glyphs; Greek tonos,
+  U+010F and U+0338 compositions; usWinAscent 803.
+
+Version 0.006 (Sumi eMono)
+- Five weights and a variable wght 300-700 font from three compatible
+  masters; 135 characters.
+
+Version 0.005 (Sumi eMono Regular)
+- First closed Regular: 135 characters, 183 glyphs, complete Spanish,
+  39 approved ligatures.
+
+Versions 0.001-0.004
+- Development builds of the Regular (phases 1 to 4).
+
+Acknowledgements
+
+Designer: Keiko.
+Copyright holder: kitasa-elburakku.

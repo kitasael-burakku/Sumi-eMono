@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idieresis" format="2">
+  <advance width="600"/>
+  <unicode hex="00EF"/>
+  <anchor x="291" y="657" name="top"/>
+  <outline>
+    <component base="i.dotless"/>
+    <component base="uni0308" xOffset="291" yOffset="521"/>
+  </outline>
+</glyph>

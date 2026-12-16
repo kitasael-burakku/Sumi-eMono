@@ -1,0 +1,12 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+# The compiler emits calt from com.sumiEmono.ligatures in lib.plist.
+
+@Dotted = [i j];
+@Dotless = [i.dotless j.dotless];
+@AboveMarks = [gravecomb acutecomb uni0302 tildecomb uni0308];
+
+feature ccmp {
+    sub @Dotted' @AboveMarks by @Dotless;
+} ccmp;

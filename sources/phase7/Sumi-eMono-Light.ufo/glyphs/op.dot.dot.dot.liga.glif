@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="op.dot.dot.dot.liga" format="2">
+  <advance width="600" />
+  <outline>
+    <component base="period" xOffset="-1081" />
+    <component base="period" xOffset="-601" />
+    <component base="period" xOffset="-124" />
+  </outline>
+</glyph>
