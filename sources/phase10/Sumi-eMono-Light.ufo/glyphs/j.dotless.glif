@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="j.dotless" format="2">
+  <advance width="600" />
+  <anchor x="358" y="509.0" name="top" />
+  <outline>
+    <contour>
+      <point x="206" y="-72" type="qcurve" />
+      <point x="216" y="-71" />
+      <point x="228" y="-80" />
+      <point x="235" y="-93" />
+      <point x="244" y="-111" />
+      <point x="262" y="-124" />
+      <point x="280" y="-124" type="qcurve" />
+      <point x="295" y="-123" />
+      <point x="315" y="-83" />
+      <point x="324" y="-22" />
+      <point x="328" y="58" />
+      <point x="328" y="104" type="qcurve" />
+      <point x="328" y="145" />
+      <point x="325" y="230" />
+      <point x="321" y="311" />
+      <point x="317" y="377" />
+      <point x="314" y="418" />
+      <point x="314" y="422" type="qcurve" />
+      <point x="313" y="438" />
+      <point x="333" y="455" />
+      <point x="345" y="454" type="qcurve" />
+      <point x="357" y="455" />
+      <point x="376" y="440" />
+      <point x="376" y="424" type="qcurve" />
+      <point x="382" y="331" />
+      <point x="391" y="165" />
+      <point x="391" y="94" type="qcurve" />
+      <point x="391" y="5" />
+      <point x="370" y="-125" />
+      <point x="322" y="-192" />
+      <point x="278" y="-191" type="qcurve" />
+      <point x="253" y="-191" />
+      <point x="214" y="-171" />
+      <point x="188" y="-143" />
+      <point x="175" y="-114" />
+      <point x="175" y="-105" type="qcurve" />
+      <point x="174" y="-91" />
+      <point x="193" y="-71" />
+    </contour>
+  </outline>
+</glyph>

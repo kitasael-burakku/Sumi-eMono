@@ -18,27 +18,53 @@ The Font Software is licensed under the SIL Open Font License, Version 1.1
 installation tools are licensed under the MIT License (see LICENSE-MIT.txt).
 LICENSING.md lists which files fall under each licence.
 
-This release (0.009) contains:
-- five static weights: Light (300), Regular (400), Medium (500),
-  SemiBold (600) and Bold (700);
-- one variable font with a wght axis from 300 to 700 and five named
-  instances;
-- 1009 Unicode characters and 1056 glyphs per face: Latin-1, Latin
-  Extended-A, monotonic Greek, Box Drawing, Block Elements, Braille
-  Patterns, mathematical operators, arrows and interface symbols;
-- 39 programming ligatures (calt), each keeping one cell per character,
+This release (0.010) contains two families, each in five static weights,
+Light (300), Regular (400), Medium (500), SemiBold (600) and Bold (700),
+and one variable font with a wght axis from 300 to 700 and five named
+instances, as TTF and WOFF2:
+- Sumi-eMono: 1027 Unicode characters and 1110 glyphs per face: Latin-1,
+  Latin Extended-A (and Romanian comma-below letters, capital sharp s),
+  monotonic Greek, Box Drawing, Block Elements, Braille Patterns,
+  mathematical operators, arrows, currency, interface and keyboard symbols;
+  77 programming ligatures (calt), each keeping one cell per character,
   and 64 sequences deliberately left unligated;
+- Sumi-eMono NL: the same drawing, characters and features without the
+  programming ligatures (1032 glyphs per face);
 - 17 combining marks with mark/mkmk positioning and ccmp compositions;
+- optional features: zero and cv01 (dotted zero), case, sups, subs, sinf
+  and frac;
 - a 600-unit cell on a 1000-unit em.
 
 Sumi-eMono has no italic. Applications that request italic may slant the
 upright design synthetically.
 
-Sumi eMono Nerd Font Mono 0.008, a separate local variant that adds
-third-party icons, is not part of this Font Software and is not covered
+The Nerd Font Mono variants, which add third-party icons, are separate
+local builds. They are not part of this Font Software and are not covered
 by this FONTLOG or by OFL.txt.
 
 ChangeLog
+
+Version 0.010
+- Zero: the handwritten oval is kept; the protruding slash is replaced by
+  a diagonal inside the oval. A dotted zero is available through zero and
+  cv01.
+- Empty set (U+2205) redrawn as a larger round circle to tell it apart from
+  O-slash, o-slash and zero at terminal sizes.
+- The <=> ligature drawn as the three comparison signs, and |>, <|, ||>,
+  <|| as a pipe with its angle.
+- 38 new ligatures: arrows of - and = from five up to eight cells, and
+  waves of ~ from four up to eight cells. Nine signs or more stay apart.
+- Neutral punctuation next to an operator (. : ; ? $ brackets quotes) no
+  longer prevents the ligature; the punctuation keeps its own cell.
+- 18 new characters: U+0218-U+021B, U+1E9E, U+20B1, U+20B4, U+2015,
+  U+21E7, U+2303, U+2318, U+2325, U+232B, U+2326, U+238B, U+23CE, U+23FB,
+  U+2423.
+- New features case, sups, subs, sinf, frac, zero and cv01.
+- New Sumi-eMono NL family and WOFF2 files.
+- Five unreachable alternate glyphs from earlier development removed.
+- All other outlines, the metrics and the 39 ligatures of 0.009 are
+  unchanged. No hinting instructions (evaluated and not adopted).
+- Approved by the designer after a visual review in Kitty and Neovim.
 
 Version 0.009 (first public Sumi-eMono release)
 - New family name Sumi-eMono (with an ASCII hyphen); the PostScript names

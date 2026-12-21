@@ -24,7 +24,7 @@ set -eu
 
 PROG=sumi-emono-install
 MANIFEST=.sumi-emono-manifest
-KNOWN="sumi-emono-static sumi-emono-variable sumi-emono-nerd-static sumi-emono-nerd-variable"
+KNOWN="sumi-emono-static sumi-emono-variable sumi-emono-nl-static sumi-emono-nl-variable sumi-emono-nerd-static sumi-emono-nerd-variable"
 
 die() { printf '%s: %s\n' "$PROG" "$*" >&2; exit 1; }
 say() { printf '%s: %s\n' "$PROG" "$*"; }
@@ -39,6 +39,8 @@ sibling() {
     case "$1" in
         sumi-emono-static) echo sumi-emono-variable ;;
         sumi-emono-variable) echo sumi-emono-static ;;
+        sumi-emono-nl-static) echo sumi-emono-nl-variable ;;
+        sumi-emono-nl-variable) echo sumi-emono-nl-static ;;
         sumi-emono-nerd-static) echo sumi-emono-nerd-variable ;;
         sumi-emono-nerd-variable) echo sumi-emono-nerd-static ;;
         *) die "variante desconocida: $1" ;;

@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="op.left.equal5.liga" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="-2659" y="413" type="qcurve"/>
+      <point x="491" y="413" type="line"/>
+      <point x="504" y="414"/>
+      <point x="522" y="398"/>
+      <point x="522" y="386" type="qcurve"/>
+      <point x="522" y="374"/>
+      <point x="504" y="358"/>
+      <point x="491" y="359" type="qcurve"/>
+      <point x="-2659" y="359" type="line"/>
+      <point x="-2671" y="358"/>
+      <point x="-2685" y="374"/>
+      <point x="-2685" y="386" type="qcurve"/>
+      <point x="-2685" y="398"/>
+      <point x="-2671" y="414"/>
+    </contour>
+    <contour>
+      <point x="-2655" y="271" type="qcurve"/>
+      <point x="486" y="271" type="line"/>
+      <point x="499" y="272"/>
+      <point x="517" y="256"/>
+      <point x="517" y="244" type="qcurve"/>
+      <point x="517" y="232"/>
+      <point x="499" y="216"/>
+      <point x="486" y="217" type="qcurve"/>
+      <point x="-2655" y="217" type="line"/>
+      <point x="-2667" y="216"/>
+      <point x="-2681" y="232"/>
+      <point x="-2681" y="244" type="qcurve"/>
+      <point x="-2681" y="256"/>
+      <point x="-2667" y="272"/>
+    </contour>
+    <contour>
+      <point x="-2810" y="341" type="line"/>
+      <point x="-2819" y="330"/>
+      <point x="-2819" y="316" type="qcurve"/>
+      <point x="-2819" y="302"/>
+      <point x="-2810" y="291" type="qcurve"/>
+      <point x="-2708" y="178" type="line"/>
+      <point x="-2701" y="169"/>
+      <point x="-2701" y="160" type="qcurve"/>
+      <point x="-2701" y="150"/>
+      <point x="-2709" y="141" type="qcurve"/>
+      <point x="-2718" y="132" type="line"/>
+      <point x="-2725" y="123"/>
+      <point x="-2733" y="124" type="qcurve"/>
+      <point x="-2741" y="123"/>
+      <point x="-2748" y="132" type="qcurve"/>
+      <point x="-2902" y="298" type="line"/>
+      <point x="-2911" y="306"/>
+      <point x="-2911" y="316" type="qcurve"/>
+      <point x="-2911" y="326"/>
+      <point x="-2902" y="334" type="qcurve"/>
+      <point x="-2749" y="498" type="line"/>
+      <point x="-2742" y="507"/>
+      <point x="-2734" y="506" type="qcurve"/>
+      <point x="-2726" y="507"/>
+      <point x="-2719" y="498" type="qcurve"/>
+      <point x="-2711" y="489" type="line"/>
+      <point x="-2703" y="481"/>
+      <point x="-2703" y="470" type="qcurve"/>
+      <point x="-2703" y="461"/>
+      <point x="-2710" y="452" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.sumiEmono.phase10</key>
+      <string>op.left.equal.equal.equal.liga + 2 celdas</string>
+    </dict>
+  </lib>
+</glyph>

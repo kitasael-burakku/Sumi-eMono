@@ -1,0 +1,35 @@
+/* Sumi-eMono on the web (WOFF2 files of Sumi-eMono-0.010-web.zip).
+   Copyright (c) 2026 kitasa-elburakku. SPDX-License-Identifier: MIT
+   Use either the variable font or the five static faces of a family. */
+
+/* Variable font: any weight from 300 to 700. */
+@font-face {
+  font-family: "Sumi-eMono";
+  src: url("Sumi-eMono-Variable.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Static faces instead (uncomment and remove the rule above):
+@font-face { font-family: "Sumi-eMono"; src: url("Sumi-eMono-Light.woff2") format("woff2"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "Sumi-eMono"; src: url("Sumi-eMono-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Sumi-eMono"; src: url("Sumi-eMono-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Sumi-eMono"; src: url("Sumi-eMono-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Sumi-eMono"; src: url("Sumi-eMono-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+*/
+
+/* Sumi-eMono NL: the same drawing without programming ligatures. */
+@font-face {
+  font-family: "Sumi-eMono NL";
+  src: url("Sumi-eMonoNL-Variable.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+code, pre, kbd, samp {
+  font-family: "Sumi-eMono", ui-monospace, monospace;
+  /* font-feature-settings: "calt" 0;  turn ligatures off */
+  /* font-feature-settings: "cv01" 1;  dotted zero */
+}

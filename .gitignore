@@ -11,6 +11,10 @@ __pycache__/
 /build/**
 !/build/**/
 !/build/**/SHA256SUMS
+# Manifests that the 0.010 build writes for its own intermediate outputs (the
+# candidate is checked against a digest pinned in scripts/phase10/release.py).
+/build/phase10/SHA256SUMS
+/build/phase10/candidata/SHA256SUMS
 
 # Release artifacts prepared locally for GitHub Releases: never committed.
 /dist/

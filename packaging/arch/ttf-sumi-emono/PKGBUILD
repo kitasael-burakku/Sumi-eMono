@@ -8,7 +8,7 @@
 # devtools: pkgctl build (or extra-x86_64-build) in this directory.
 
 pkgname=ttf-sumi-emono
-pkgver=0.009
+pkgver=0.010
 pkgrel=1
 pkgdesc="Sumi-eMono, monospaced programming typeface drawn from handwriting (five static weights)"
 arch=('any')
@@ -17,7 +17,7 @@ license=('OFL-1.1-RFN' 'MIT')
 provides=('sumi-emono-font')
 conflicts=('ttf-sumi-emono-variable')
 source=("$url/releases/download/v$pkgver/Sumi-eMono-$pkgver-static.zip")
-sha256sums=('947f6d30dacdf7ace29cc689c086af564f17d1c21aef5279d01b96bedee5fc6e')
+sha256sums=('52a1909cbd174c7fc0cc251799ce4c9e97e38666c490fb735645fa947e60594e')
 
 check() {
   cd "Sumi-eMono-$pkgver-static"

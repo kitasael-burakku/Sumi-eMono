@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="300" maximum="700" default="400"/>
+  </axes>
+  <sources>
+    <source filename="Sumi-eMono-Light.ufo" name="Light" familyname="Sumi-eMono 010 Experimental" stylename="Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </source>
+    <source filename="Sumi-eMono-Regular.ufo" name="Regular" familyname="Sumi-eMono 010 Experimental" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="Sumi-eMono-Bold.ufo" name="Bold" familyname="Sumi-eMono 010 Experimental" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Light" familyname="Sumi-eMono 010 Experimental" stylename="Light" postscriptfontname="Sumi-eMono-010Experimental-Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance name="Regular" familyname="Sumi-eMono 010 Experimental" stylename="Regular" postscriptfontname="Sumi-eMono-010Experimental-Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="Medium" familyname="Sumi-eMono 010 Experimental" stylename="Medium" postscriptfontname="Sumi-eMono-010Experimental-Medium">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="SemiBold" familyname="Sumi-eMono 010 Experimental" stylename="SemiBold" postscriptfontname="Sumi-eMono-010Experimental-SemiBold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="Bold" familyname="Sumi-eMono 010 Experimental" stylename="Bold" postscriptfontname="Sumi-eMono-010Experimental-Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni021A" format="2">
+  <advance width="600"/>
+  <unicode hex="021A"/>
+  <anchor x="302" y="0" name="bottom"/>
+  <anchor x="302" y="665" name="top"/>
+  <outline>
+    <component base="T"/>
+    <component base="uni0326" xOffset="302"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.sumiEmono.phase10</key>
+      <string>compuesto de glifos aprobados</string>
+    </dict>
+  </lib>
+</glyph>

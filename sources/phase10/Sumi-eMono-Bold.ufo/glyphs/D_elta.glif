@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Delta" format="2">
+  <advance width="600"/>
+  <unicode hex="0394"/>
+  <anchor x="300" y="664" name="top"/>
+  <outline>
+    <contour>
+      <point x="157" y="101" type="line"/>
+      <point x="443" y="101" type="line"/>
+      <point x="300" y="424" type="line"/>
+    </contour>
+    <contour>
+      <point x="73" y="0" type="line"/>
+      <point x="61" y="-1"/>
+      <point x="50" y="2" type="qcurve"/>
+      <point x="35" y="5"/>
+      <point x="24" y="12" type="qcurve"/>
+      <point x="14" y="19"/>
+      <point x="8" y="27" type="qcurve"/>
+      <point x="3" y="35"/>
+      <point x="2" y="43" type="qcurve"/>
+      <point x="0" y="51"/>
+      <point x="2" y="59" type="qcurve"/>
+      <point x="3" y="65"/>
+      <point x="6" y="70" type="qcurve"/>
+      <point x="238" y="596" type="line"/>
+      <point x="242" y="604"/>
+      <point x="248" y="610" type="qcurve"/>
+      <point x="257" y="619"/>
+      <point x="271" y="624" type="qcurve"/>
+      <point x="285" y="630"/>
+      <point x="300" y="630" type="qcurve"/>
+      <point x="315" y="630"/>
+      <point x="329" y="624" type="qcurve"/>
+      <point x="343" y="619"/>
+      <point x="352" y="610" type="qcurve"/>
+      <point x="358" y="604"/>
+      <point x="361" y="596" type="qcurve"/>
+      <point x="594" y="70" type="line"/>
+      <point x="597" y="65"/>
+      <point x="598" y="59" type="qcurve"/>
+      <point x="600" y="51"/>
+      <point x="598" y="43" type="qcurve"/>
+      <point x="597" y="35"/>
+      <point x="592" y="27" type="qcurve"/>
+      <point x="586" y="19"/>
+      <point x="576" y="12" type="qcurve"/>
+      <point x="565" y="5"/>
+      <point x="550" y="2" type="qcurve"/>
+      <point x="539" y="-1"/>
+      <point x="527" y="0" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>
